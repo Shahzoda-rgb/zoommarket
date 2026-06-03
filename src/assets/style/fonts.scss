@@ -1,0 +1,51 @@
+$Inter: ('Bold', 700),
+        ('Medium', 500),
+        ('Regular', 400),
+        ('Light', 300);
+
+@each $name,$weight in $Inter {
+    @font-face {
+        font-family: 'Inter';
+        font-weight: $weight;
+        src: url('@/assets/fonts/Inter/Inter_#{name}.ttf');
+    }
+}
+
+$Montserrat: ('Bold', 700),
+        ('Medium', 500),
+        ('Regular', 400),
+        ('Light', 300);
+
+@each $name,$weight in $Montserrat {
+    @font-face {
+        font-family: 'Montserrat';
+        font-weight: $weight;
+        src: url('@/assets/fonts/Montserrat/Montserrat_#{name}.ttf');
+    }
+}
+
+$Raleway: ('Bold', 700),
+        ('Medium', 500),
+        ('Regular', 400),
+        ('Light', 300);
+
+@each $name,$weight in $Raleway {
+    @font-face {
+        font-family: 'Raleway';
+        font-weight: $weight;
+        src: url('@/assets/fonts/Raleway/Raleway_#{name}.ttf');
+    }
+}
+
+$Roboto: ('Bold', 700),
+        ('Medium', 500),
+        ('Regular', 400),
+        ('Light', 300);
+
+@each $name,$weight in $Roboto {
+    @font-face {
+        font-family: 'Roboto';
+        font-weight: $weight;
+        src: url('@/assets/fonts/Roboto/Roboto_#{name}.ttf');
+    }
+}
